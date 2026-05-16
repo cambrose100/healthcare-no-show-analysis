@@ -1,0 +1,8 @@
+Tableau Dashboard: https://public.tableau.com/views/HealthcareAppointmentNo-ShowAnalysis_17789069455250/HealthcareNo-ShowDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+Dataset source: 
+https://www.kaggle.com/code/ahmedayad20/medical-appointment-no-shows/input?select=KaggleV2-May-2016.csv
+
+Project notes:
+- SQL analysis completed
+- Tableau dashboard completed 
